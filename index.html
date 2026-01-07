@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="/src/style.css" rel="stylesheet" />
+    <title>Cyber Shield</title>
+  </head>
+
+  <body class="bg-black text-white overflow-x-hidden antialiased">
+    <!-- Navbar -->
+    <nav
+      class="fixed top-0 left-0 w-full z-50 flex flex-wrap items-center justify-between px-4 sm:px-6 md:px-8 py-3 sm:py-4 bg-black/70 backdrop-blur-md"
+    >
+      <div
+        class="font-orbitron font-bold tracking-wider text-lg sm:text-xl md:text-2xl"
+      >
+        CYBER SHIELD
+      </div>
+
+      <ul
+        class="flex gap-4 sm:gap-6 md:gap-8 text-sm sm:text-base font-zalando"
+      >
+        <li>
+          <a href="#section-1" class="hover:text-amber-400 transition">Home</a>
+        </li>
+        <li>
+          <a href="#section-2" class="hover:text-amber-400 transition">About</a>
+        </li>
+        <li>
+          <a href="#section-3" class="hover:text-amber-400 transition"
+            >Contact</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <div id="app" class="relative">
+      <!-- WebGL Canvas -->
+      <div id="canvas" class="fixed inset-0 pointer-events-none"></div>
+
+      <!-- SECTION 1: HERO -->
+      <section
+        id="section-1"
+        class="h-screen relative z-10 flex items-center justify-center px-6 pt-24"
+      >
+        <div class="text-center">
+          <h1
+            class="font-orbitron font-extrabold tracking-widest leading-none text-[2.5rem] sm:text-[3.5rem] md:text-[5rem] lg:text-[6rem]"
+          >
+            CYBER SHIELD
+          </h1>
+
+          <p
+            class="mt-6 sm:mt-8 mx-auto max-w-xl sm:max-w-2xl md:max-w-3xl text-sm sm:text-base md:text-xl font-zalando text-white/80"
+          >
+            A digital fortress forged in light and logic. Where pixels hum,
+            geometry breathes, and motion tells a story. This is not just a
+            website—it’s a signal in the noise.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECTION 2: ABOUT -->
+      <section
+        id="section-2"
+        class="relative z-10 min-h-screen flex flex-col md:flex-row gap-16 md:gap-20 px-6 sm:px-10 py-24 sm:py-32"
+      >
+        <!-- LEFT -->
+        <div class="md:w-1/2 space-y-6">
+          <h2 class="font-orbitron font-bold text-2xl sm:text-3xl md:text-4xl">
+            Built for the Future
+          </h2>
+
+          <p class="font-zalando text-sm sm:text-base md:text-lg text-white/80">
+            Cyber Shield explores modern web boundaries—real-time graphics,
+            immersive interaction, and intentional design. Motion carries
+            weight. Silence has purpose.
+          </p>
+
+          <p class="font-zalando text-sm sm:text-base md:text-lg text-white/80">
+            The web should feel alive. Not stitched pages—but environments
+            shaped by scroll, depth, and presence.
+          </p>
+
+          <p class="font-zalando text-sm sm:text-base md:text-lg text-white/80">
+            Dark space isn’t empty. It’s breathing room.
+          </p>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="md:w-1/2 space-y-6">
+          <h2 class="font-orbitron font-bold text-2xl sm:text-3xl md:text-4xl">
+            Design Meets Code
+          </h2>
+
+          <p class="font-zalando text-sm sm:text-base md:text-lg text-white/80">
+            Under the surface: modular systems, clean architecture, animation
+            driven by intent—not noise.
+          </p>
+
+          <p class="font-zalando text-sm sm:text-base md:text-lg text-white/80">
+            Geometry, lighting, and motion speak. They guide without shouting.
+          </p>
+
+          <p class="font-zalando text-sm sm:text-base md:text-lg text-white/80">
+            Scroll slowly. Look closer. The shield waits.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECTION 3: CTA -->
+      <section
+        id="section-3"
+        class="relative z-10 h-screen flex items-center justify-center px-6"
+      >
+        <div class="text-center max-w-xl sm:max-w-2xl md:max-w-3xl">
+          <h2 class="font-orbitron font-bold text-3xl sm:text-4xl md:text-5xl">
+            Step Inside
+          </h2>
+
+          <p
+            class="mt-6 font-zalando text-sm sm:text-base md:text-lg text-white/80"
+          >
+            You already feel it—the pull toward immersive interfaces.
+            Experiences that resonate, not just respond.
+          </p>
+
+          <p
+            class="mt-4 font-zalando text-sm sm:text-base md:text-lg text-white/80"
+          >
+            The future isn’t waiting. It’s rendering now.
+          </p>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer
+        class="relative z-20 bg-black/80 py-10 px-6 text-center space-y-3"
+      >
+        <p class="font-zalando text-xs sm:text-sm text-white/70">
+          © 2026 Cyber Shield. All rights reserved.
+        </p>
+
+        <p class="font-zalando text-xs sm:text-sm text-white/70">
+          “Helmet” (<a
+            href="https://skfb.ly/RnoW"
+            target="_blank"
+            class="underline hover:text-amber-400 transition"
+          >
+            https://skfb.ly/RnoW </a
+          >) by Abimael Gonzalez · CC BY 4.0
+        </p>
+
+        <p class="font-zalando text-xs text-white/50">
+          Made with intent, motion, and late-night focus.
+        </p>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
